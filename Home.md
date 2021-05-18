@@ -2,7 +2,7 @@
 ---
 
 ### 準備
-まず、自分のPCにリポジトリをクローンする（コピーして持ってくる）。
+まず、作業ディレクトリにリポジトリをクローンする（コピーして持ってくる）。
 ```
 $ git clone https://github.com/username/username.github.io
 ```
