@@ -1,7 +1,8 @@
 ## webページ更新の流れ
 ---
 
-### 準備(最初の一回だけ)
+### 準備(最初の一回だけ)  
+
 まず、作業ディレクトリにリポジトリをクローンする（コピーして持ってくる）。
 ```
 $ git clone https://github.com/username/username.github.io
@@ -11,7 +12,8 @@ $ git clone https://github.com/username/username.github.io
 $ cd username.github.io
 ```
 
-## ここからは、ファイルを書き換えるたびに実行する（変更をGitHubに保存する）。
+## ここからは、ファイルを書き換えるたびに実行する（変更をGitHubに保存する）。  
+
 ### インデックスにファイルを追加する。
 ```
 $ git add --all
