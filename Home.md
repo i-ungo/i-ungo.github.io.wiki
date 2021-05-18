@@ -1,7 +1,7 @@
 ## webページ更新の流れ
 ---
 
-### 準備
+### 準備(最初の一回だけ)
 まず、作業ディレクトリにリポジトリをクローンする（コピーして持ってくる）。
 ```
 $ git clone https://github.com/username/username.github.io
@@ -11,7 +11,8 @@ $ git clone https://github.com/username/username.github.io
 $ cd username.github.io
 ```
 
-### ローカルリポジトリにファイルを追加する。
+## ここからは、ファイルを書き換えるたびに実行する（変更をGitHubに保存する）。
+### インデックスにファイルを追加する。
 ```
 $ git add --all
 ```
@@ -25,7 +26,7 @@ $ git add [追加したいファイル名]
 $ git commit -m "Initial commit"
 ```
 
-### リモートリポジトリへプッシュする(Githubに変更を申請)。
+### プッシュする(Gitのリモートリポジトリに変更を申請)。
 ```
 $ git push (-u) origin master
 ```
