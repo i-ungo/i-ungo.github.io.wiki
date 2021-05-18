@@ -30,7 +30,7 @@ $ git commit -m "Initial commit"
 
 ### プッシュする(Gitのリモートリポジトリに変更を申請)。
 ```
-$ git push (-u) origin master
+$ git push -u origin master
 ```
 一応ブランチの確認（自分はmasterブランチではなくmainブランチになってたので...）。
 ```
